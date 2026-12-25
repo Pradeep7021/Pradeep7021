@@ -1,31 +1,52 @@
-## 👋 Hi there, I'm Pradeep Gupta
+# 👋 Hi, I'm a Data Analyst
 
-🎓 I'm a B.Tech graduate in Computer Science  
-💻 Passionate about **DSA (Data Structures & Algorithms)**  
-🌐 Exploring the world of **Web Development**  
-🤖 Curious and excited about the future of **Artificial Intelligence**  
+📊 Passionate about transforming raw data into meaningful business insights.
+
+- 🔍 I enjoy solving business problems using data analysis.
+- 📈 Interested in business intelligence, data visualization, and KPI analysis.
+- 🛠️ Currently improving my skills in SQL, Python, Power BI, and Excel.
+- 🚀 Exploring customer behavior, sales analytics, and product analytics.
+- 🎯 My goal is to build data-driven solutions that support better business decisions.
+
+## 🛠️ Technical Skills
+
+- **Data Analysis:** Excel, Python, SQL
+- **Data Visualization:** Power BI, Matplotlib, Seaborn
+- **Python Libraries:** Pandas, NumPy
+- **Databases:** MySQL
+- **Tools:** Git, GitHub, Jupyter Notebook
+
+## 📚 Areas of Interest
+
+- Exploratory Data Analysis (EDA)
+- Data Cleaning and Transformation
+- Business Intelligence
+- Customer Segmentation
+- Sales and Revenue Analysis
+- KPI and Funnel Analysis
+- Dashboard Development
+- Customer Retention and Churn Analysis
+
+## 📂 What You'll Find Here
+
+- SQL queries and business case studies
+- Interactive Power BI dashboards
+- Python-based data analysis projects
+- Excel dashboards and reports
+- Real-world datasets and analytical insights
+
+## 🌱 Currently Learning
+
+- Advanced SQL
+- Python for Data Analysis
+- Power BI and DAX
+- Product Analytics
+- Business Problem Solving
+
+## 💡 My Approach
+
+Data → Analysis → Insights → Business Decisions
 
 ---
 
-### 🚀 What I'm Working On
-- Sharpening my skills in **DSA** and problem-solving  
-- Building cool **web projects**  
-- Learning and experimenting with AI TOOLS 
-
----
-
-### 🌱 Currently Learning
-- Advanced **JavaScript**  
-- REACT FRAMEWORK  
-
----
-
-### 📫 How to Reach Me
-- ✉️ Email: "GUPTAPRADEEP7021@GMAIL.COM"  
-- 🔗 LinkedIn: [your-linkedin](https://www.linkedin.com/in/pradeepgupta01/)  
-- 🧑‍💻 GitHub: [github.com/Pradeep7021](https://github.com/Pradeep7021)  
-
----
-
-### ❤️ Fun Fact  
-I enjoy turning complex problems into simple solutions — and coffee fuels my code! ☕🚀
+⭐ Explore my repositories to see my data analysis projects and learning journey.
